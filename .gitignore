@@ -1,0 +1,10 @@
+.build/
+__pycache__/
+*.pyc
+runs/*
+!runs/.gitkeep
+.fog/
+*.bin
+*.fhex
+*.fhetch
+*_workload_*/

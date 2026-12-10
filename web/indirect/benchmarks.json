@@ -1,0 +1,190 @@
+{
+  "aligned": {
+    "job_id": "24caa252-819a-4cd1-9180-9963be007cc3",
+    "runner": "mac",
+    "trustee_location": "mac",
+    "vm_host_trusted": false,
+    "keys": "cold, fresh disposable key set per run",
+    "parameters": {
+      "scheme": "CKKS",
+      "ring_dimension": 65536,
+      "slots": 32768,
+      "depth": 3,
+      "scale_bits": 42,
+      "first_mod_bits": 57,
+      "rotations": [
+        1,
+        2,
+        4
+      ],
+      "decode_type": "complex"
+    },
+    "bytes": {
+      "evaluation_setup": 50338563,
+      "witness_ciphertexts": 100697112,
+      "result_ciphertext": 1049731,
+      "fog_upload": 152213885,
+      "fog_download": 1049760
+    },
+    "timings": {
+      "key_setup_seconds": 0.4366896250285208,
+      "independent_encryption_seconds": 1.8796743764542043,
+      "evaluation_seconds": 19.314688217000366,
+      "evaluation_with_process_seconds": 20.007443875074387,
+      "decryption_seconds": 0.27383445762097836,
+      "total_seconds": 22.607536541298032,
+      "queue_seconds": 0,
+      "remote_job_seconds": 16,
+      "upload_seconds": 11.961,
+      "download_seconds": 0.042,
+      "remote_compute_seconds": null
+    },
+    "diagnostics": {
+      "max_real_error": 2.070155643352223e-06,
+      "max_imaginary_residual": 1.657444239853997e-06,
+      "slots_checked": 32768
+    },
+    "circuit_sha256": "ea14322b9cf8d1268f2635737bdca22c59c603211ab02656e3429e389095856e"
+  },
+  "staggered": {
+    "job_id": "fddacbe6-0cb7-452e-abc8-d85358dac1d9",
+    "runner": "mac",
+    "trustee_location": "mac",
+    "vm_host_trusted": false,
+    "keys": "cold, fresh disposable key set per run",
+    "parameters": {
+      "scheme": "CKKS",
+      "ring_dimension": 65536,
+      "slots": 32768,
+      "depth": 3,
+      "scale_bits": 42,
+      "first_mod_bits": 57,
+      "rotations": [
+        1,
+        2,
+        4
+      ],
+      "decode_type": "complex"
+    },
+    "bytes": {
+      "evaluation_setup": 50338563,
+      "witness_ciphertexts": 100697112,
+      "result_ciphertext": 1049731,
+      "fog_upload": 152213885,
+      "fog_download": 1049760
+    },
+    "timings": {
+      "key_setup_seconds": 0.6167483329772949,
+      "independent_encryption_seconds": 2.1166159161366522,
+      "evaluation_seconds": 14.556680380999751,
+      "evaluation_with_process_seconds": 15.127275541890413,
+      "decryption_seconds": 0.20373233268037438,
+      "total_seconds": 18.074821874964982,
+      "queue_seconds": 1,
+      "remote_job_seconds": 12,
+      "upload_seconds": 7.678,
+      "download_seconds": 0.002,
+      "remote_compute_seconds": null
+    },
+    "diagnostics": {
+      "max_real_error": 1.0067800427434235e-06,
+      "max_imaginary_residual": 1.0120282393184802e-06,
+      "slots_checked": 32768
+    },
+    "circuit_sha256": "ea14322b9cf8d1268f2635737bdca22c59c603211ab02656e3429e389095856e"
+  },
+  "alternate": {
+    "job_id": "13584a3d-b38d-4516-947c-11af1b0906cc",
+    "runner": "mac",
+    "trustee_location": "mac",
+    "vm_host_trusted": false,
+    "keys": "cold, fresh disposable key set per run",
+    "parameters": {
+      "scheme": "CKKS",
+      "ring_dimension": 65536,
+      "slots": 32768,
+      "depth": 3,
+      "scale_bits": 42,
+      "first_mod_bits": 57,
+      "rotations": [
+        1,
+        2,
+        4
+      ],
+      "decode_type": "complex"
+    },
+    "bytes": {
+      "evaluation_setup": 50338563,
+      "witness_ciphertexts": 100697112,
+      "result_ciphertext": 1049731,
+      "fog_upload": 152213885,
+      "fog_download": 1049760
+    },
+    "timings": {
+      "key_setup_seconds": 0.4194411658681929,
+      "independent_encryption_seconds": 1.9106050841510296,
+      "evaluation_seconds": 14.878885048000484,
+      "evaluation_with_process_seconds": 15.565427707973868,
+      "decryption_seconds": 0.2741397093050182,
+      "total_seconds": 18.181078583933413,
+      "queue_seconds": 1.0,
+      "remote_job_seconds": 12.0,
+      "upload_seconds": 10.992,
+      "download_seconds": 0.002,
+      "remote_compute_seconds": null
+    },
+    "diagnostics": {
+      "max_real_error": 1.7911353236144123e-06,
+      "max_imaginary_residual": 1.8789857829263995e-06,
+      "slots_checked": 32768
+    },
+    "circuit_sha256": "ea14322b9cf8d1268f2635737bdca22c59c603211ab02656e3429e389095856e"
+  },
+  "withheld": {
+    "job_id": "e5350314-0646-45fa-a083-9252704bc829",
+    "runner": "mac",
+    "trustee_location": "mac",
+    "vm_host_trusted": false,
+    "keys": "cold, fresh disposable key set per run",
+    "parameters": {
+      "scheme": "CKKS",
+      "ring_dimension": 65536,
+      "slots": 32768,
+      "depth": 3,
+      "scale_bits": 42,
+      "first_mod_bits": 57,
+      "rotations": [
+        1,
+        2,
+        4
+      ],
+      "decode_type": "complex"
+    },
+    "bytes": {
+      "evaluation_setup": 50338563,
+      "witness_ciphertexts": 100697112,
+      "result_ciphertext": 1049731,
+      "fog_upload": 152213885,
+      "fog_download": 1049760
+    },
+    "timings": {
+      "key_setup_seconds": 0.41706587513908744,
+      "independent_encryption_seconds": 1.8961316253989935,
+      "evaluation_seconds": 13.207582880999325,
+      "evaluation_with_process_seconds": 13.726678042206913,
+      "decryption_seconds": 0.21510379202663898,
+      "total_seconds": 16.264403082896024,
+      "queue_seconds": 1,
+      "remote_job_seconds": 11,
+      "upload_seconds": 9.282,
+      "download_seconds": 0.002,
+      "remote_compute_seconds": null
+    },
+    "diagnostics": {
+      "max_real_error": 7.918063478259872e-07,
+      "max_imaginary_residual": 9.010949455592294e-07,
+      "slots_checked": 32768
+    },
+    "circuit_sha256": "ea14322b9cf8d1268f2635737bdca22c59c603211ab02656e3429e389095856e"
+  }
+}

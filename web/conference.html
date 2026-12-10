@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mango · One year later</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:4vh 5vw;background:#0e211f;color:#faf6e8;font:18px/1.45 system-ui,sans-serif}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-bottom:16px;border-bottom:1px solid #46635c}
+b,a,small{color:#ffcb69}small{font-weight:700;letter-spacing:.09em}h1{font:normal clamp(32px,5vw,58px)/1.08 Georgia;margin:15px 0 22px}h2{font-size:22px;margin:0 0 10px}
+article{padding:26px;background:#193630;border-radius:16px;border:1px solid #46635c}main{margin:30px 0}p{max-width:75ch}em{font:normal 48px Georgia;color:#a3ebc9;display:block}button,select,.action{display:inline-block;color:#fff;background:#1b3832;border:1px solid #78938b;border-radius:8px;padding:12px 18px;font:inherit;cursor:pointer;text-decoration:none}
+.primary{background:#ffcb69;color:#112820;font-weight:700}button:disabled{opacity:.45;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:14px}footer{margin-top:24px;font-size:14px;color:#b4c9c2}code{overflow-wrap:anywhere;font-size:14px}
+#error{color:#ffad97}input{max-width:100%}summary{cursor:pointer}details{margin-top:20px}progress{width:100%;accent-color:#ffcb69}
+</style>
+<header><strong>Mango &nbsp; / &nbsp; Seattle</strong><a href="index.html">Inspect the Fog run ↗</a></header>
+<progress id="progress" max="5" value="1"></progress>
+<main id="stage" aria-live="polite">Loading recorded evidence…</main>
+<p id="error" role="alert"></p>
+<nav><button id="back">Back</button><button id="reset">Restart</button><button class="primary" id="next">Continue</button></nav>
+<footer>Recorded Fog computation · Simulated encounters, permissions, retirement and candidate · The example receipts are public and transferable. No attendee data is used.</footer>
+<script type="module">
+import {checkReport,assess} from './interview.mjs';
+const $=id=>document.getElementById(id), stage=$('stage');
+let step=0,choice=0,report,receipts,link,version=0;
+const cards=(rows)=>'<div class="grid">'+rows.map(([name,n,desc])=>'<article><h2>'+name+'</h2><em>'+n+'</em>'+desc+'</article>').join('')+'</div>';
+async function verify(receipt){
+  const id=++version;
+  $('error').textContent='';
+  $('result').replaceChildren();
+  try{
+    const x=await assess(receipt,report);
+    if(id!==version)return;
+    $('result').innerHTML='<small>DEMO SIGNATURE VALID · '+x.date+' · AFTERNOON</small><h1>The '+x.tag+' and registration</h1>'+
+      cards([['Morning',x.morning,'permitted joint windows'],['Afternoon of the receipt',x.afternoon,'permitted joint windows']])+
+      '<p>'+(x.afternoon===0?'No permitted afternoon overlap appears in this report.':x.afternoon<x.morning?'The link weakened. I would ask for more context.':'The link held up. Other phones give this receipt context even a year later.')+'</p>'+
+      '<p>The signature checks the example receipt. Anyone could copy it. The counts describe the tag and cannot establish who attended.</p>'+
+      '<a class="action" id="save" download="mango-receipt.json">Download this receipt</a> <button id="other">Compare the other receipt</button>';
+    if(link)URL.revokeObjectURL(link);
+    link=URL.createObjectURL(new Blob([JSON.stringify({message:receipt.message,signature:receipt.signature})],{type:'application/json'}));
+    $('save').href=link;
+    $('other').onclick=()=>{choice=receipts.findIndex(r=>r.message!==receipt.message);step=3;render()};
+  }catch(e){if(id===version)$('error').textContent=e.message}
+}
+function render(){
+  version++;$('error').textContent='';$('progress').value=step+1;
+  $('back').disabled=!step;$('next').hidden=step===4;
+  $('next').textContent=['See the morning','Move the book','Retire sticker and jump one year','Show interviewer this receipt'][step]||'';
+  if(step===0){
+    stage.innerHTML='<small>01 / DECEMBER 10, 2026 · THE HACKATHON</small><h1>We were both here.<br>We never met.</h1><p>Imagine three tags at today’s event. A future job candidate keeps a private tap receipt. Sixteen other phones volunteer observations independently.</p>'+
+      cards([['Patent cube','A','At registration. We assume the organizer placed it here.'],['Interview book','B','Passed from table to table.'],['Sticker','C','Attached to a meeting table until the event ends.']])+
+      '<p>Each phone encrypts its encounters and its permission for each pair under the same public key. Nobody has to exchange contact details.</p>';
+  }else if(step<=2){
+    const a=report.counts[step-1];
+    stage.innerHTML='<small>0'+(step+1)+' / RECORDED FOG · '+(step===1?'MORNING':'AFTERNOON')+'</small><h1>'+(step===1?'Which tags turn up together?':'Only the book loses both connections.')+'</h1>'+
+      cards(['Cube + book','Cube + sticker','Book + sticker'].map((s,i)=>[s,a[i],step===1?'permitted joint windows':'morning count '+report.counts[0][i]]))+
+      '<p>One count means one phone saw both tags in the same short window and allowed that pair. Each tag appears in 256 windows per period in the synthetic inputs.</p>'+
+      '<p><b>Six rounded results matched the plaintext twin.</b> '+report.timings.total_seconds.toFixed(2)+' s end to end. A single trusted local decryptor opens the aggregate. Fog gets no secret key.</p><code id="job"></code>'+
+      (step===2?'<p>Tear the sticker and retire it manually. The morning and afternoon reports survive.</p>':'');
+    $('job').textContent=report.job_id;
+  }else if(step===3){
+    stage.innerHTML='<small>04 / DECEMBER 2027 · PRIVATE WALLET SIMULATION</small><h1>“You were at that hackathon?<br>So was I.”</h1><article><h2>Choose one historical receipt</h2><p>The candidate was outside the 16-phone report. The sticker was retired after the event. Neither receipt names a future interviewer.</p><select id="choice" aria-label="Receipt to present"><option>Sticker · afternoon</option><option>Book · afternoon</option></select></article><p>Preview what the interviewer can check locally. Nothing is sent. The other receipt stays out of the exported file.</p>';
+    $('choice').value=$('choice').options[choice].value;$('choice').onchange=e=>choice=e.target.selectedIndex;
+  }else{
+    stage.innerHTML='<small>05 / INTERVIEWER · LOCAL CHECK AGAINST THE HISTORICAL REPORT</small><div id="result"></div><p><a href="verify.html" target="_blank" rel="noopener">Open a separate interviewer window ↗</a></p><details open><summary>Check an exported demo receipt independently</summary><input aria-label="Receipt JSON" type="file" id="file" accept=".json"><p>Try changing the tag or date in the file. The original signature will fail. This checks a fictional issuer against a bundled public key. The Fog report is trusted separately.</p></details>';
+    $('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{await verify(JSON.parse(await f.text()))}catch(err){version++;$('result').replaceChildren();$('error').textContent='Invalid receipt file.'}};
+    verify(receipts[choice]);
+  }
+}
+try{
+  const get=async p=>{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw Error('Missing '+p);return r.json()};
+  report=checkReport(await get('fog.json'));receipts=await get('receipts.json');
+  $('back').onclick=()=>{if(step)step--;render()};$('next').onclick=()=>{if(step<4)step++;render()};$('reset').onclick=()=>{step=choice=0;render()};render();
+}catch(e){stage.textContent='Replay unavailable. Serve web/ on localhost.';$('error').textContent=e.message}
+</script></html>

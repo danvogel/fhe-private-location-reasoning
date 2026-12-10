@@ -1,0 +1,18 @@
+{
+  "aligned": {
+    "message": "{\"kind\":\"mango-indirect-report-v1\",\"event\":\"mango-synthetic-aligned-2026\",\"reference\":\"R-registration\",\"endpoint\":\"T-breakout\",\"interval\":{\"start\":\"2026-12-10T19:00:00Z\",\"end\":\"2026-12-10T19:10:00Z\"},\"purpose\":\"indirect-session-corroboration\",\"score\":8,\"twin_agreement\":true,\"provenance\":{\"engine\":\"fog\",\"target\":\"FOG\",\"job_id\":\"24caa252-819a-4cd1-9180-9963be007cc3\",\"recorded_at\":\"2026-12-10T19:56:41.368342+00:00\",\"runner\":\"mac\",\"trustee_location\":\"mac\"}}",
+    "signature": "Wx8czUBQe3CShodY7H7RVSX12DC0WgHZqEelYAQPxvVLZfQvhXUwWrlm98si72hIwoY62nuDhnRglxUwiXn/fQ=="
+  },
+  "staggered": {
+    "message": "{\"kind\":\"mango-indirect-report-v1\",\"event\":\"mango-synthetic-staggered-2026\",\"reference\":\"R-registration\",\"endpoint\":\"T-breakout\",\"interval\":{\"start\":\"2026-12-10T19:00:00Z\",\"end\":\"2026-12-10T19:10:00Z\"},\"purpose\":\"indirect-session-corroboration\",\"score\":0,\"twin_agreement\":true,\"provenance\":{\"engine\":\"fog\",\"target\":\"FOG\",\"job_id\":\"fddacbe6-0cb7-452e-abc8-d85358dac1d9\",\"recorded_at\":\"2026-12-10T19:58:47.385760+00:00\",\"runner\":\"mac\",\"trustee_location\":\"mac\"}}",
+    "signature": "7PI9DIxaaYoihQG83WFtF/X64EkJsg1rvO28/5qIZ8jm3TK2ZTLojbVM/S0dfj5MlxhhVVkpvC5lCGptS86bJw=="
+  },
+  "alternate": {
+    "message": "{\"kind\":\"mango-indirect-report-v1\",\"event\":\"mango-synthetic-alternate-2026\",\"reference\":\"R-registration\",\"endpoint\":\"T-breakout\",\"interval\":{\"start\":\"2026-12-10T19:00:00Z\",\"end\":\"2026-12-10T19:10:00Z\"},\"purpose\":\"indirect-session-corroboration\",\"score\":8,\"twin_agreement\":true,\"provenance\":{\"engine\":\"fog\",\"target\":\"FOG\",\"job_id\":\"13584a3d-b38d-4516-947c-11af1b0906cc\",\"recorded_at\":\"2026-12-10T20:00:19.715134+00:00\",\"runner\":\"mac\",\"trustee_location\":\"mac\"}}",
+    "signature": "4I2ORZGgmV37Jw2nXkCYOcup/mPf08xBcVL8mujExsxs7E/4+w4/+DF3S3X721Vww32zMuuxjlxC8I/KmYgf0w=="
+  },
+  "withheld": {
+    "message": "{\"kind\":\"mango-indirect-report-v1\",\"event\":\"mango-synthetic-withheld-2026\",\"reference\":\"R-registration\",\"endpoint\":\"T-breakout\",\"interval\":{\"start\":\"2026-12-10T19:00:00Z\",\"end\":\"2026-12-10T19:10:00Z\"},\"purpose\":\"indirect-session-corroboration\",\"score\":0,\"twin_agreement\":true,\"provenance\":{\"engine\":\"fog\",\"target\":\"FOG\",\"job_id\":\"e5350314-0646-45fa-a083-9252704bc829\",\"recorded_at\":\"2026-12-10T19:59:57.616834+00:00\",\"runner\":\"mac\",\"trustee_location\":\"mac\"}}",
+    "signature": "/yPX51xLrH6C6Bx8FAzVRZujUgH/SsMlW3prQuysdmCqnI3jzbIEio8ai1Le/7lcaUJhSt6qXhuG3ukeTSbxhg=="
+  }
+}

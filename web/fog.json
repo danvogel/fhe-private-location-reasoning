@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "mode": "Live Fog",
+  "engine": "fog",
+  "recorded_at": "2026-12-10T18:22:47.211293+00:00",
+  "fixture": "standard",
+  "witnesses": 16,
+  "windows_per_witness": 64,
+  "total_rows": 1024,
+  "job_id": "186ad8df-7821-4597-8bf5-6ed548f2b6db",
+  "counts": [
+    [
+      112,
+      112,
+      112
+    ],
+    [
+      16,
+      128,
+      16
+    ]
+  ],
+  "counts_raw": [
+    [
+      111.99999922877386,
+      111.99999908289273,
+      112.0000012099518
+    ],
+    [
+      16.000000084609383,
+      127.9999977718695,
+      16.000000001219263
+    ]
+  ],
+  "twin": [
+    [
+      112.0,
+      112.0,
+      112.0
+    ],
+    [
+      16.0,
+      128.0,
+      16.0
+    ]
+  ],
+  "errors": [
+    [
+      7.712261407277765e-07,
+      9.171072719027507e-07,
+      1.2099518045260993e-06
+    ],
+    [
+      8.460938261123374e-08,
+      2.228130497883285e-06,
+      1.2192629128549015e-09
+    ]
+  ],
+  "max_error": 2.228130497883285e-06,
+  "slots_checked": 32768,
+  "max_slot_error": 4.080485624058383e-06,
+  "padding_error": 2.412064281250562e-06,
+  "repetition_error": 5.780100124752607e-06,
+  "key_state": "cold / freshly generated",
+  "parameters": {
+    "scheme": "CKKS",
+    "ring_dimension": 65536,
+    "slots": 32768,
+    "depth": 2,
+    "scale_bits": 42,
+    "first_mod_bits": 57,
+    "rotations": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ]
+  },
+  "bytes": {
+    "evaluation_setup": 62922339,
+    "witness_ciphertexts": 151054800,
+    "result_ciphertext": 1049683,
+    "fog_transport_upload": 215133593,
+    "fog_transport_download": 1049712
+  },
+  "timings": {
+    "key_setup_with_container_seconds": 0.5055489577353001,
+    "encryption_with_containers_seconds": 3.650258293375373,
+    "remote_wall_with_container_seconds": 29.879727583378553,
+    "evaluation_wall_seconds": 29.36286642999994,
+    "decryption_with_container_seconds": 0.2250770409591496,
+    "total_seconds": 34.27806795807555,
+    "queue_seconds": 1.0,
+    "remote_job_seconds": 27.0,
+    "remote_compute_seconds": null,
+    "upload_seconds": 22.685,
+    "download_seconds": 0.047
+  },
+  "local_evaluator_peak_rss_bytes": 475021312,
+  "transport_log": [
+    {
+      "direction": "upload",
+      "bytes": 215133593
+    }
+  ],
+  "fog_metadata": {
+    "job_id": "186ad8df-7821-4597-8bf5-6ed548f2b6db",
+    "status": "completed",
+    "target": "FOG",
+    "enqueued_at": "2026-12-10T18:22:17",
+    "assigned_at": "2026-12-10T18:22:18",
+    "started_at": "2026-12-10T18:22:19",
+    "ended_at": "2026-12-10T18:22:46",
+    "bytes_in": 215133593,
+    "bytes_out": 1049712,
+    "upload_seconds": 22.685,
+    "download_seconds": 0.047
+  },
+  "ring_identity_checked": false,
+  "ciphertext_excerpt": {
+    "format": "OpenFHE binary; 64 bytes at midpoint",
+    "hex": "003993105a53000000eccb548d73020000cdd22b8051000000f62cf082eb000000d91950e528010000cf0dded0a10100008101bf24f8030000700824d7fc0200",
+    "sha256": "dd6679f538c6dbb25e045d2a7469b3a77223f6f8c9c4501e59cba4f16ac91538"
+  },
+  "simulated": [
+    "phones",
+    "encounters",
+    "permissions",
+    "time windows",
+    "retirement"
+  ],
+  "verified": true
+}

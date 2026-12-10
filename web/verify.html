@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mango · Interviewer</title>
+<style>
+body{font:19px/1.55 system-ui;margin:10vh auto;max-width:720px;padding:20px;background:#102623;color:#fff6df}h1{font:44px Georgia}a,b{color:#ffbf51}output{display:block;white-space:pre-line;overflow-wrap:anywhere;margin:24px 0;padding:22px;background:#193630;color:#a3ebc9}input{font:inherit;max-width:100%}
+</style>
+<b>MANGO / INTERVIEWER</b><h1>What was this tag worth as evidence?</h1>
+<p>Open one exported example receipt. This page checks its signature against the fictional issuer’s public key and reads the recorded Fog report. The file stays in this browser.</p>
+<label>Choose receipt <input id="file" type="file" accept=".json"></label>
+<output id="answer" role="status">Waiting for a receipt.</output>
+<p>These public samples can be copied. A valid signature establishes integrity under the demo key. It cannot establish attendance, receipt ownership or the truth of a location claim. Registration is an assumed reference. The report is separately trusted.</p>
+<a href="conference.html">Open the candidate simulation</a>
+<script type="module">
+import {assess} from './interview.mjs';
+const file=document.querySelector('#file'),out=document.querySelector('#answer');
+file.onchange=async()=>{
+ const f=file.files[0];if(!f)return;
+ file.disabled=true;out.textContent='Checking…';
+ try{
+   const r=await (await fetch('./fog.json')).json();
+   const x=await assess(JSON.parse(await f.text()),r);
+   out.textContent=['Valid demo signature','Presented tag: '+x.tag+' · '+x.date+' · '+x.period,
+   'Other phones saw this tag and registration together in '+x.afternoon+' permitted windows that afternoon ('+x.morning+' that morning).',
+   'Fog job '+x.job].join('\n\n');
+ }catch(e){out.textContent='Could not verify. '+e.message}finally{file.disabled=false}
+};
+</script></html>

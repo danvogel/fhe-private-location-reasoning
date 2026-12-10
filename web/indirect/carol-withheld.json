@@ -1,0 +1,4 @@
+{
+  "message": "{\"kind\":\"mango-session-receipt-v1\",\"event\":\"mango-synthetic-withheld-2026\",\"reference\":\"R-registration\",\"endpoint\":\"T-breakout\",\"interval\":{\"start\":\"2026-12-10T19:00:00Z\",\"end\":\"2026-12-10T19:10:00Z\"},\"purpose\":\"indirect-session-corroboration\",\"fictional_issuer\":\"Mango indirect session demo\",\"notice\":\"Public copyable synthetic receipt. Carol is separate from all contributors. No identity or attendance guarantee.\"}",
+  "signature": "Wjn7740Df8StS2I5CEqiqTIVPijT0oUyFclNUyhcABG2PBsoYhgQS4o3OkNRTLamBTOeKaEB+my+AKPGVy+zEw=="
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "message": "{\"issuer\":\"Mango fictional fixture\",\"tag\":\"sticker\",\"date\":\"2026-12-10\",\"period\":\"afternoon\"}",
+    "signature": "jn6jCq+KfqSOW3Z+5yeC/dBlYIhjNG5uhRNaPuWc+FuRJg1IvvFAU9ehQf4Tni4PpURqitZw4gdYJzfGAVqXPQ=="
+  },
+  {
+    "message": "{\"issuer\":\"Mango fictional fixture\",\"tag\":\"book\",\"date\":\"2026-12-10\",\"period\":\"afternoon\"}",
+    "signature": "Xtx4zVfTVs9DQlPhvsEf7uTEJZiADP1t0v+PiejJyO0f4laS9qR8lXFuVBeyluhPbRpI6HWooAMNvBELm2Cvdw=="
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "mode": "Local test",
+  "engine": "cpu",
+  "recorded_at": "2026-12-10T18:22:50.327411+00:00",
+  "fixture": "standard",
+  "witnesses": 16,
+  "windows_per_witness": 64,
+  "total_rows": 1024,
+  "job_id": null,
+  "counts": [
+    [
+      112,
+      112,
+      112
+    ],
+    [
+      16,
+      128,
+      16
+    ]
+  ],
+  "counts_raw": [
+    [
+      112.00000034496667,
+      111.99999986452389,
+      111.99999897113013
+    ],
+    [
+      15.999998282214882,
+      128.00000151869693,
+      15.999999677692855
+    ]
+  ],
+  "twin": [
+    [
+      112.0,
+      112.0,
+      112.0
+    ],
+    [
+      16.0,
+      128.0,
+      16.0
+    ]
+  ],
+  "errors": [
+    [
+      3.449666650112704e-07,
+      1.3547611388275982e-07,
+      1.0288698746308e-06
+    ],
+    [
+      1.7177851177052617e-06,
+      1.518696933544561e-06,
+      3.2230714452907705e-07
+    ]
+  ],
+  "max_error": 1.7177851177052617e-06,
+  "slots_checked": 32768,
+  "max_slot_error": 4.031364809975457e-06,
+  "padding_error": 2.752371401426033e-06,
+  "repetition_error": 5.147689563500535e-06,
+  "key_state": "cold / freshly generated",
+  "parameters": {
+    "scheme": "CKKS",
+    "ring_dimension": 65536,
+    "slots": 32768,
+    "depth": 2,
+    "scale_bits": 42,
+    "first_mod_bits": 57,
+    "rotations": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ]
+  },
+  "bytes": {
+    "evaluation_setup": 62922339,
+    "witness_ciphertexts": 151054800,
+    "result_ciphertext": 1049683,
+    "fog_transport_upload": null,
+    "fog_transport_download": null
+  },
+  "timings": {
+    "key_setup_with_container_seconds": 0.4726725840009749,
+    "encryption_with_containers_seconds": 3.7478630831465125,
+    "remote_wall_with_container_seconds": null,
+    "evaluation_wall_seconds": 1.3992235839998557,
+    "decryption_with_container_seconds": 0.1797246253117919,
+    "total_seconds": 5.951625292189419,
+    "queue_seconds": null,
+    "remote_job_seconds": null,
+    "remote_compute_seconds": null,
+    "upload_seconds": null,
+    "download_seconds": null
+  },
+  "local_evaluator_peak_rss_bytes": 258768896,
+  "transport_log": [],
+  "fog_metadata": {},
+  "ring_identity_checked": false,
+  "ciphertext_excerpt": {
+    "format": "OpenFHE binary; 64 bytes at midpoint",
+    "hex": "0023271e28eb010000269f6035e20000002436bf2d1c0200006a727fbdb70100003384ed4ca6010000f6c77841b4000000185c34290f0300007c60f407e80000",
+    "sha256": "54706b5caade12e36b163eeca45f4de2516ed800006bb4f1cb00ebb4cc0cc9d1"
+  },
+  "simulated": [
+    "phones",
+    "encounters",
+    "permissions",
+    "time windows",
+    "retirement"
+  ],
+  "verified": true
+}

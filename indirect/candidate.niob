@@ -1,0 +1,24 @@
+// Proposed second workload. Compile separately from app/circuit.niob.
+// Caller must provide >= 2 phones, three full-ring periodic ciphertexts each.
+scheme CKKS {
+    security: 128-classic
+    ring_dim: 65536
+    depth: 3
+    precision: 42
+    first_mod: 57
+    scaling: flexible_auto
+}
+requires { add, mul, rotate([1,2,4]) }
+fn run_circuit(inputs: vec<enc<f64>>) -> enc<f64> {
+    let prefix: enc<f64> = (inputs[0] * inputs[1]) * inputs[2]
+    let total: enc<f64> = zero()
+    for w in 1..(len(inputs) / 3) {
+        let legs: enc<f64> = (inputs[3*w] * inputs[3*w+1]) * inputs[3*w+2]
+        total = total + legs * rotate(prefix, 4)
+        prefix = prefix + legs
+    }
+    total = total + rotate(total, 1)
+    total = total + rotate(total, 2)
+    total = total + rotate(total, 4)
+    return compress(total, 1)
+}

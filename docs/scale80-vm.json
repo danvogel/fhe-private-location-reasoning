@@ -1,0 +1,102 @@
+{
+  "aligned": {
+    "job_id": "ac05216c-0763-4e80-bafb-2e3d24751a3e",
+    "recorded_at": "2026-12-10T21:27:47.647963+00:00",
+    "runner": "niobium-vm",
+    "trustee_location": "niobium-vm",
+    "execution_isolation": "separate native processes, one trusted host/account",
+    "synthetic_case": "aligned",
+    "witnesses": 80,
+    "score": 800,
+    "expected_scalar": 800,
+    "diagnostics": {
+      "max_real_error": 6.300234770151292e-05,
+      "max_imaginary_residual": 4.777334347267781e-05,
+      "slots_checked": 32768
+    },
+    "timings": {
+      "key_setup_seconds": 0.5457134179996501,
+      "independent_encryption_seconds": 16.963367349011605,
+      "evaluation_seconds": 24.61735130099987,
+      "evaluation_with_process_seconds": 24.86189908599954,
+      "decryption_seconds": 0.08007243900101457,
+      "total_seconds": 42.4853040650014,
+      "queue_seconds": 1.0,
+      "remote_job_seconds": null,
+      "upload_seconds": null,
+      "download_seconds": null,
+      "remote_compute_seconds": null
+    },
+    "bytes": {
+      "evaluation_setup": 50338563,
+      "witness_ciphertexts": 1006971120,
+      "result_ciphertext": 1049731,
+      "fog_upload": null,
+      "fog_download": null
+    },
+    "circuit_sha256": "ea14322b9cf8d1268f2635737bdca22c59c603211ab02656e3429e389095856e",
+    "fog_metadata": {
+      "job_id": "ac05216c-0763-4e80-bafb-2e3d24751a3e",
+      "status": "running",
+      "target": "FOG",
+      "enqueued_at": "2026-12-10T21:27:23",
+      "assigned_at": "2026-12-10T21:27:24",
+      "started_at": "2026-12-10T21:27:31",
+      "ended_at": null,
+      "bytes_in": null,
+      "bytes_out": null,
+      "upload_seconds": null,
+      "download_seconds": null
+    }
+  },
+  "staggered": {
+    "job_id": "9e999f06-8b3a-4e55-8cb8-75c0a216616c",
+    "recorded_at": "2026-12-10T21:22:03.478905+00:00",
+    "runner": "niobium-vm",
+    "trustee_location": "niobium-vm",
+    "execution_isolation": "separate native processes, one trusted host/account",
+    "synthetic_case": "staggered",
+    "witnesses": 80,
+    "score": 0,
+    "expected_scalar": 0,
+    "diagnostics": {
+      "max_real_error": 3.850125165325251e-05,
+      "max_imaginary_residual": 3.238865315957274e-05,
+      "slots_checked": 32768
+    },
+    "timings": {
+      "key_setup_seconds": 0.5381334649991913,
+      "independent_encryption_seconds": 17.07043277399316,
+      "evaluation_seconds": 26.905106330999843,
+      "evaluation_with_process_seconds": 27.181588535999254,
+      "decryption_seconds": 0.07987897699968016,
+      "total_seconds": 44.904744616000244,
+      "queue_seconds": 1.0,
+      "remote_job_seconds": null,
+      "upload_seconds": null,
+      "download_seconds": null,
+      "remote_compute_seconds": null
+    },
+    "bytes": {
+      "evaluation_setup": 50338563,
+      "witness_ciphertexts": 1006971120,
+      "result_ciphertext": 1049731,
+      "fog_upload": null,
+      "fog_download": null
+    },
+    "circuit_sha256": "ea14322b9cf8d1268f2635737bdca22c59c603211ab02656e3429e389095856e",
+    "fog_metadata": {
+      "job_id": "9e999f06-8b3a-4e55-8cb8-75c0a216616c",
+      "status": "running",
+      "target": "FOG",
+      "enqueued_at": "2026-12-10T21:21:36",
+      "assigned_at": "2026-12-10T21:21:37",
+      "started_at": "2026-12-10T21:21:45",
+      "ended_at": null,
+      "bytes_in": null,
+      "bytes_out": null,
+      "upload_seconds": null,
+      "download_seconds": null
+    }
+  }
+}

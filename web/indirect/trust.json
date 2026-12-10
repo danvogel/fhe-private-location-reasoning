@@ -1,0 +1,10 @@
+{
+  "issuer": "Fictional Mango indirect demo issuer",
+  "public_key": {
+    "kty": "EC",
+    "x": "4Ez-scuyYSL3PVpwYtY7dCgCA_aeBnmc94SxYZ2RM7A",
+    "y": "T2BVThWSAQLy9VVCPskaP_DMKcXDt6n4g9rIhP-Ob1I",
+    "crv": "P-256"
+  },
+  "notice": "Bundled public trust anchor; private key discarded. Signatures authenticate demo statements, not Fog execution."
+}
